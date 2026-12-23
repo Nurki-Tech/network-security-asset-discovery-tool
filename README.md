@@ -90,13 +90,3 @@ The tool displays network interface information and generates a JSON report insi
 * Broadcast address
 * Total addresses
 * Private IP status
-
-## Disclaimer
-
-This project is designed for educational purposes and for analyzing the network configuration of systems you own or are authorized to test.
-
-## Author
-
-Nurki Ali
-
-Computer Science Student | Aspiring Network Security Professional
